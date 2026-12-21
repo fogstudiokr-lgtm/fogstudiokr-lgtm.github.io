@@ -105,6 +105,11 @@
       "@type": "Question",
       "name": "Is ClearMeta free, and do I need an account?",
       "acceptedAnswer": { "@type": "Answer", "text": "It is free and there is no sign-up, watermark or daily limit on batches. Optional $3 tips keep it running, and nothing on the page can see your photos because the photos never leave your device and the tool works offline." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does ClearMeta remove AI metadata such as C2PA Content Credentials?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, in the default Original size and Original format mode. C2PA Content Credentials and other JUMBF data are stored in JPEG APP11 segments, and ClearMeta drops every APP segment except JFIF (APP0), the APP14 colour-transform segment and the ICC colour profile (APP2). That removes AI-generation labels, edit history and content credentials together with the rest of the metadata, without re-encoding. Resizing or converting re-encodes the pixels into a clean new file that carries no metadata at all." }
     }
   ]
 }
@@ -909,6 +914,10 @@ h1 .h1-kw::before{content:"";width:26px;height:1px;background:var(--blue);flex:n
         <div class="faq-item">
           <button type="button" class="faq-q" aria-expanded="false"><span>Is ClearMeta free, and do I need an account?</span><span class="faq-ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span></button>
           <div class="faq-a">It is free and there is no sign-up, watermark or daily limit on batches. Optional $3 tips keep it running, and nothing on the page can see your photos because the photos never leave your device and the tool works offline.</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span>Does ClearMeta remove AI metadata such as C2PA Content Credentials?</span><span class="faq-ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span></button>
+          <div class="faq-a">Yes, in the default Original size and Original format mode. C2PA Content Credentials and other JUMBF data are stored in JPEG APP11 segments, and ClearMeta drops every APP segment except JFIF (APP0), the APP14 colour-transform segment and the ICC colour profile (APP2). That removes AI-generation labels, edit history and content credentials together with the rest of the metadata, without re-encoding. Resizing or converting re-encodes the pixels into a clean new file that carries no metadata at all.</div>
         </div>
       </div>
     </div>
