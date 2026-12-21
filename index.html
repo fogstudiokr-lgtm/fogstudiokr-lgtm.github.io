@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuietDesk — Free Browser-Only Tools for Freelance Math, Photos &amp; PDFs</title>
+<meta name="description" content="Free browser-only tools: ClearTake invoice rate calculator, ClearMeta photo metadata remover, RedactSafe PDF redactor and BindSafe PDF merger. Zero uploads, no sign-up.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://fogstudiokr-lgtm.github.io/">
+<meta name="theme-color" content="#F4F0E6">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QuietDesk">
+<meta property="og:title" content="QuietDesk — Small tools that never let go of your files.">
+<meta property="og:description" content="A small shelf of free utilities that run entirely in your browser: invoice math, photo metadata, PDF redaction and PDF page organizing. Zero uploads, no sign-up.">
+<meta property="og:url" content="https://fogstudiokr-lgtm.github.io/">
+<meta property="og:image" content="https://fogstudiokr-lgtm.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QuietDesk — Small tools that never let go of your files.">
+<meta name="twitter:description" content="Free browser-only tools for invoices, photo metadata and PDFs. Nothing is uploaded.">
+<meta name="twitter:image" content="https://fogstudiokr-lgtm.github.io/og.png">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "QuietDesk",
+  "url": "https://fogstudiokr-lgtm.github.io/",
+  "inLanguage": "en",
+  "description": "A small shelf of free, browser-only tools for freelancers, photos and PDFs. Files are processed on the device and never uploaded."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "QuietDesk tools",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "url": "https://fogstudiokr-lgtm.github.io/cleartake/",
+      "name": "ClearTake — Freelance Take-Home & Invoice Rate Calculator"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "url": "https://fogstudiokr-lgtm.github.io/clearmeta/",
+      "name": "ClearMeta — Remove EXIF & GPS Metadata from Photos"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "url": "https://fogstudiokr-lgtm.github.io/redactsafe/",
+      "name": "RedactSafe — Client-Side PDF Redactor"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "url": "https://fogstudiokr-lgtm.github.io/bindsafe/",
+      "name": "BindSafe — Browser-Only PDF Merger & Splitter"
+    }
+  ]
+}
+</script>
+
+<style>
+:root{
+  --paper:#F4F0E6;
+  --paper-deep:#EAE4D3;
+  --surface:#FCFAF4;
+  --ink:#1A1915;
+  --ink-2:#4D493F;
+  --ink-3:#7B7566;
+  --line:#D8D1BE;
+  --line-strong:#C3BAA3;
+  --forest:#1C3D32;
+  --forest-deep:#12281F;
+  --mint:#A9E3C5;
+  --mint-hi:#BDF0D4;
+  --cream:#F5F0E3;
+  --serif:ui-serif,Georgia,Cambria,"Times New Roman",Times,serif;
+  --sans:system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --radius:20px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *,*::before,*::after{animation:none !important;transition:none !important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--mint);color:var(--forest-deep)}
+a{color:inherit}
+img,svg{display:block}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 clamp(20px,4.5vw,44px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--forest);color:var(--cream);padding:10px 16px;border-radius:0 0 10px 0;z-index:100;font-size:14px;text-decoration:none}
+.skip:focus{left:0}
+a:focus-visible,button:focus-visible{outline:2px solid var(--forest);outline-offset:3px;border-radius:8px}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:30;background:rgba(244,240,230,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:22px;letter-spacing:-.01em;line-height:1}
+.brand-mark{width:30px;height:30px;border-radius:8px;flex:none}
+.brand-word{font-weight:600}
+.nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,28px);font-size:14.5px}
+.nav a{color:var(--ink-2);text-decoration:none;padding:6px 0}
+.nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.header-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line-strong);border-radius:999px;background:rgba(252,250,244,.65);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.pulse{width:7px;height:7px;border-radius:50%;background:#2E8B63;box-shadow:0 0 0 0 rgba(46,139,99,.5);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,139,99,.45)}70%,100%{box-shadow:0 0 0 7px rgba(46,139,99,0)}}
+@media (max-width:820px){.nav{display:none}}
+@media (max-width:480px){.header-pill .long{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(48px,7.5vw,92px) 0 clamp(36px,5vw,64px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,.72fr);gap:clamp(28px,5vw,64px);align-items:center}
+.eyebrow{display:flex;align-items:center;gap:10px;margin:0;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--forest)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor;flex:none}
+h1{margin:18px 0 20px;font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.4vw,76px);line-height:1.03;letter-spacing:-.022em;text-wrap:balance}
+h1 em{font-style:italic;color:var(--forest)}
+.lede{margin:0;max-width:57ch;color:var(--ink-2);font-size:clamp(17px,1.5vw,19.5px);line-height:1.62}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:999px;border:1px solid transparent;font-size:15px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .18s ease,background-color .18s ease,border-color .18s ease,box-shadow .18s ease}
+.btn:focus-visible{border-radius:999px}
+.btn-primary{background:var(--forest);color:var(--cream)}
+.btn-primary:hover{background:var(--forest-deep);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line-strong);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--surface);transform:translateY(-1px)}
+
+.ledger{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px 20px;box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 26px 48px -34px rgba(24,32,24,.45)}
+.ledger-head{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.ledger-head .dot{width:8px;height:8px;border-radius:50%;background:#2E8B63}
+.ledger-rows{margin:14px 0 0}
+.ledger-row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row dt{color:var(--ink-2);font-size:14.5px}
+.ledger-row dd{margin:0;font-family:var(--serif);font-size:27px;line-height:1;color:var(--forest);font-variant-numeric:tabular-nums}
+.ledger-foot{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13px;line-height:1.5;color:var(--ink-3)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.ledger{max-width:460px}}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(44px,6.5vw,84px) 0}
+.section-alt{background:var(--paper-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:700px;margin-bottom:clamp(26px,3.6vw,42px)}
+.kicker{margin:0;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--forest)}
+h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-.018em;text-wrap:balance}
+.section-sub{margin:0;color:var(--ink-2);font-size:17px;line-height:1.6}
+
+/* ---------- Tool cards ---------- */
+.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,26px)}
+.tool-card{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,2.7vw,32px);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.tool-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--accent)}
+.tool-card:hover{transform:translateY(-3px);border-color:var(--line-strong);box-shadow:0 26px 48px -34px rgba(24,32,24,.45)}
+.tool-card:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+.tool-cleartake{--accent:#1E6B52;--accent-ink:#145240;--tint:#E3EFE7}
+.tool-clearmeta{--accent:#2246E0;--accent-ink:#1B37B8;--tint:#E9EDFF}
+.tool-redactsafe{--accent:#C13A25;--accent-ink:#A62E1B;--tint:#FBE7E1}
+.tool-bindsafe{--accent:#C98A1E;--accent-ink:#7E5409;--tint:#FBF0D9}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.tool-icon{width:44px;height:44px;border-radius:12px;flex:none}
+.tool-tag{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--tint);color:var(--accent-ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.tool-card h3{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:clamp(25px,2.5vw,31px);line-height:1.1;letter-spacing:-.012em}
+.tool-desc{margin:0 0 18px;color:var(--ink-2);font-size:15.5px;line-height:1.62}
+.tool-points{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:9px}
+.tool-points li{position:relative;padding-left:18px;color:var(--ink-2);font-size:14.5px;line-height:1.5}
+.tool-points li::before{content:"";position:absolute;left:0;top:.52em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.card-cta{margin-top:auto;display:inline-flex;align-items:center;gap:8px;width:fit-content;color:var(--accent-ink);font-size:15px;font-weight:600;text-decoration:none}
+.card-cta::after{content:"";position:absolute;inset:0}
+.card-cta .arrow{transition:transform .2s ease}
+.tool-card:hover .card-cta .arrow{transform:translateX(4px)}
+.card-cta:focus-visible{outline:none}
+@media (max-width:820px){.tool-grid{grid-template-columns:1fr}}
+
+/* ---------- Ad slot ---------- */
+.ad-slot{display:grid;gap:6px;justify-items:center;margin:clamp(34px,4.6vw,52px) auto 0;max-width:970px}
+.ad-label{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.ad-unit{width:100%;min-height:96px;display:grid;place-items:center;border:1px dashed var(--line-strong);border-radius:14px;background:rgba(252,250,244,.55);color:var(--ink-3);font-size:13px;letter-spacing:.02em;text-align:center;padding:12px}
+
+/* ---------- Why local ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.why-card{padding-top:18px;border-top:1px solid var(--line-strong)}
+.why-num{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--forest)}
+.why-card h3{margin:10px 0 8px;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.15;letter-spacing:-.01em}
+.why-card p{margin:0;color:var(--ink-2);font-size:15.5px;line-height:1.62}
+.verify{margin-top:clamp(28px,3.8vw,42px);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.4vw,26px)}
+.verify h3{margin:0 0 14px;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--forest)}
+.verify ol{list-style:none;counter-reset:step;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 26px}
+.verify li{counter-increment:step;display:flex;gap:10px;color:var(--ink-2);font-size:14.5px;line-height:1.5}
+.verify li::before{content:counter(step);flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--forest);color:var(--cream);font-family:var(--mono);font-size:11px;display:grid;place-items:center}
+@media (max-width:880px){.why-grid{grid-template-columns:1fr}.verify ol{grid-template-columns:1fr}}
+
+/* ---------- Support ---------- */
+.support{padding-bottom:clamp(54px,7vw,90px)}
+.support-card{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(250px,.6fr);gap:clamp(22px,4vw,48px);align-items:center;background:var(--forest);color:var(--cream);border-radius:24px;padding:clamp(28px,4.4vw,52px)}
+.support-card .kicker{color:var(--mint)}
+.support-card h2{color:#F6F2E6}
+.support-card p{margin:0;max-width:56ch;color:rgba(245,240,227,.78);font-size:16px;line-height:1.62}
+.support-action{display:grid;gap:10px;justify-items:start}
+.btn-support{background:var(--mint);color:#12281F;padding:14px 24px}
+.btn-support:hover{background:var(--mint-hi);transform:translateY(-1px)}
+.btn-support:focus-visible{outline:2px solid var(--mint-hi);outline-offset:3px}
+.btn-support svg{width:18px;height:18px}
+.fine{margin:0;font-size:12.5px;color:rgba(245,240,227,.55)}
+@media (max-width:820px){.support-card{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+.site-footer{border-top:1px solid var(--line);padding:34px 0 28px;background:var(--paper)}
+.footer-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.footer-brand p{max-width:47ch;margin:10px 0 0;color:var(--ink-2);font-size:14px;line-height:1.62}
+.footer-nav{display:flex;flex-wrap:wrap;gap:10px 22px;padding-top:6px;font-size:14px}
+.footer-nav a{color:var(--ink-2);text-decoration:none}
+.footer-nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.footer-bottom{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:24px;padding-top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--ink-3)}
+.footer-bottom .legal{font-family:var(--sans);letter-spacing:0;font-size:12px}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="QuietDesk home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1C3D32"/><rect x="6" y="9" width="20" height="2.6" rx="1.3" fill="#F5F0E3"/><rect x="6" y="14.7" width="13.5" height="2.6" rx="1.3" fill="#F5F0E3"/><rect x="6" y="20.4" width="9.5" height="2.6" rx="1.3" fill="#A9E3C5"/><circle cx="24.3" cy="21.7" r="2.3" fill="#A9E3C5"/></svg>
+      <span class="brand-word">QuietDesk</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#tools">Tools</a>
+      <a href="#why">Why local</a>
+      <a href="#support">Support</a>
+    </nav>
+    <span class="header-pill"><span class="pulse" aria-hidden="true"></span>100% browser-only<span class="long"> · zero uploads</span></span>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">100% Browser-Only · Zero Uploads · Free Forever</p>
+        <h1 id="hero-title">Small tools that <em>never let go</em> of your files.</h1>
+        <p class="lede">QuietDesk is a small shelf of free utilities for freelancers, photos and PDFs. Every tool runs inside this browser tab — your files never leave your device, and there is nothing to sign up for.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">Browse the tools</a>
+          <a class="btn btn-ghost" href="#why">How it works</a>
+        </div>
+      </div>
+
+      <aside class="ledger" aria-label="What a QuietDesk tool never asks for">
+        <div class="ledger-head"><span>This tab only</span><span class="dot" aria-hidden="true"></span></div>
+        <dl class="ledger-rows">
+          <div class="ledger-row"><dt>Files uploaded</dt><dd>0</dd></div>
+          <div class="ledger-row"><dt>Accounts required</dt><dd>0</dd></div>
+          <div class="ledger-row"><dt>Daily limits</dt><dd>0</dd></div>
+          <div class="ledger-row"><dt>Price to use</dt><dd>$0</dd></div>
+        </dl>
+        <p class="ledger-foot">Open your browser’s network panel while a tool runs — and watch it stay quiet.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="tools" aria-labelledby="tools-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">The shelf</p>
+        <h2 id="tools-title">Four tools, one quiet desk.</h2>
+        <p class="section-sub">Pick what you need. Each tool opens on its own page, keeps working offline once loaded, and never sends your files anywhere.</p>
+      </div>
+
+      <div class="tool-grid">
+
+        <article class="tool-card tool-cleartake" aria-labelledby="tool-cleartake">
+          <div class="card-top">
+            <svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#15604A"/><rect x="6" y="8.5" width="17" height="3.4" rx="1.7" fill="#F5F0E3"/><rect x="6" y="14.3" width="12.5" height="3.4" rx="1.7" fill="#F5F0E3"/><rect x="6" y="20.1" width="8" height="3.4" rx="1.7" fill="#A9E3C5"/></svg>
+            <span class="tool-tag">Freelance · Finance</span>
+          </div>
+          <h3 id="tool-cleartake">ClearTake</h3>
+          <p class="tool-desc">Work backward from the take-home you want. ClearTake adds card fees, FX spread, marketplace cuts and a quarterly tax reserve, then shows the invoice amount and minimum hourly rate you need to charge.</p>
+          <ul class="tool-points">
+            <li>Target take-home to invoice amount on one screen</li>
+            <li>Card, wire, FX and marketplace fee presets</li>
+            <li>Hourly rate check and a one-page print summary</li>
+          </ul>
+          <a class="card-cta" href="./cleartake/">Open ClearTake <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="tool-card tool-clearmeta" aria-labelledby="tool-clearmeta">
+          <div class="card-top">
+            <svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#11151C"/><rect x="6" y="9" width="20" height="14" rx="2.5" fill="none" stroke="#F7F5EF" stroke-width="2"/><circle cx="12" cy="14" r="1.7" fill="#C9F169"/><path d="M8 21l5.5-5 4 3.5 3-2.5L24 21" stroke="#F7F5EF" stroke-width="2" stroke-linejoin="round" fill="none"/><path d="M5.5 26.5L26.5 5.5" stroke="#2246E0" stroke-width="2.8" stroke-linecap="round"/></svg>
+            <span class="tool-tag">Photos · Privacy</span>
+          </div>
+          <h3 id="tool-clearmeta">ClearMeta</h3>
+          <p class="tool-desc">Strip EXIF, GPS, camera and date metadata from JPG, PNG and WebP photos — then resize, convert or pack them into a ZIP. In original size and format, the image data is copied untouched.</p>
+          <ul class="tool-points">
+            <li>Removes GPS, serial numbers, lens data and capture dates</li>
+            <li>Batch resize, convert and download as ZIP (up to 50 photos)</li>
+            <li>Checks the output so no metadata blocks remain</li>
+          </ul>
+          <a class="card-cta" href="./clearmeta/">Open ClearMeta <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="tool-card tool-redactsafe" aria-labelledby="tool-redactsafe">
+          <div class="card-top">
+            <svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#13161B"/><path d="M9.5 6.5h9.2L23 10.8V25.5H9.5z" fill="#F6F4EE"/><path d="M18.5 6.5v4.5H23" fill="none" stroke="#13161B" stroke-width="1.5" stroke-linejoin="round"/><rect x="12.2" y="12" width="8.2" height="2.4" rx="1.2" fill="#D6402A"/><rect x="12.2" y="16.6" width="5.6" height="2.4" rx="1.2" fill="#13161B"/><rect x="12.2" y="20.8" width="8.2" height="1.8" rx=".9" fill="#BDB7A8"/></svg>
+            <span class="tool-tag">PDF · Privacy</span>
+          </div>
+          <h3 id="tool-redactsafe">RedactSafe</h3>
+          <p class="tool-desc">Black out text in a PDF for real. Each page is flattened to a high-resolution image with your boxes burned into the pixels, then rebuilt as a new PDF with no hidden text layer and no leftover metadata.</p>
+          <ul class="tool-points">
+            <li>Permanent, pixel-level redaction — not a black box drawn on top</li>
+            <li>Text layer removed, and the rebuilt file checked</li>
+            <li>150, 200 or 300 DPI output for screen or print</li>
+          </ul>
+          <a class="card-cta" href="./redactsafe/">Open RedactSafe <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="tool-card tool-bindsafe" aria-labelledby="tool-bindsafe">
+          <div class="card-top">
+            <svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#10221F"/><rect x="8.5" y="6" width="11" height="15.5" rx="1.6" fill="#F3F0E7" opacity=".5"/><rect x="12.5" y="10" width="12" height="16" rx="1.6" fill="#F3F0E7"/><path d="M15.6 13.2h5.8M15.6 16.2h5.8M15.6 19.2h3.6" stroke="#10221F" stroke-width="1.5" stroke-linecap="round" fill="none"/><path d="M10.4 10.4h.1M10.4 14.4h.1M10.4 18.4h.1" stroke="#D99A2B" stroke-width="2.6" stroke-linecap="round"/></svg>
+            <span class="tool-tag">PDF · Organize</span>
+          </div>
+          <h3 id="tool-bindsafe">BindSafe</h3>
+          <p class="tool-desc">Merge, split, reorder, rotate and delete PDF pages on one thumbnail board. Pages are copied as they are, not turned into pictures, so text stays selectable and searchable.</p>
+          <ul class="tool-points">
+            <li>Merge several PDFs in the order you pick</li>
+            <li>Split by range, every N pages, or back by source file</li>
+            <li>Rotate, remove and reorder pages by drag and drop</li>
+          </ul>
+          <a class="card-cta" href="./bindsafe/">Open BindSafe <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+      </div>
+
+      <!-- Ad slot: hub leaderboard, below the tool cards. Replace the placeholder inside .ad-unit with your responsive ad unit code; keep the .ad-slot wrapper and label. -->
+      <div class="ad-slot" role="complementary" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <div class="ad-unit" data-ad-slot="hub-leaderboard"><span>Responsive ad unit</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section section-alt" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Why local</p>
+        <h2 id="why-title">Why the work happens in your tab.</h2>
+        <p class="section-sub">Most online tools ask you to upload first. These do not need to — and that is the whole point.</p>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card">
+          <span class="why-num">01</span>
+          <h3>Nothing is uploaded</h3>
+          <p>Each tool is one self-contained HTML page. Your file is opened, edited and saved by your own browser — there is no server at the other end to send it to, and no copy left behind.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-num">02</span>
+          <h3>Easy to check yourself</h3>
+          <p>Open your browser’s network panel while a tool works and watch it stay silent. Turn off Wi-Fi once the page has loaded and the tool keeps going.</p>
+        </article>
+        <article class="why-card">
+          <span class="why-num">03</span>
+          <h3>Free, without a catch</h3>
+          <p>No account, no watermark and no daily limit on the tools. Small ads and optional $3 tips cover the hosting — and ads cannot see your files, because your files never leave your device.</p>
+        </article>
+      </div>
+
+      <div class="verify">
+        <h3>Check it in ten seconds</h3>
+        <ol>
+          <li>Open any tool and add a file.</li>
+          <li>Open your browser’s developer tools (F12) and pick the Network tab.</li>
+          <li>Do the work — nothing is uploaded. You can even switch off Wi-Fi first.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section support" id="support" aria-labelledby="support-title">
+    <div class="wrap">
+      <div class="support-card">
+        <div>
+          <p class="kicker">Support</p>
+          <h2 id="support-title">Free forever. A $3 tip keeps it that way.</h2>
+          <p>If one of these tools saved you an hour, you can leave a small tip. There is no subscription and nothing hidden — and if you would rather not, the tools stay exactly as free.</p>
+        </div>
+        <div class="support-action">
+          <a class="btn btn-support" href="https://www.paypal.me/wooramtools/3" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 7.5 2.8c0 5.5-7.5 10.1-7.5 10.1z" fill="currentColor"/></svg>
+            Leave a $3 tip via PayPal
+          </a>
+          <p class="fine">Opens in a new tab.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="QuietDesk top">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1C3D32"/><rect x="6" y="9" width="20" height="2.6" rx="1.3" fill="#F5F0E3"/><rect x="6" y="14.7" width="13.5" height="2.6" rx="1.3" fill="#F5F0E3"/><rect x="6" y="20.4" width="9.5" height="2.6" rx="1.3" fill="#A9E3C5"/><circle cx="24.3" cy="21.7" r="2.3" fill="#A9E3C5"/></svg>
+          <span class="brand-word">QuietDesk</span>
+        </a>
+        <p>A small shelf of browser-only tools for everyday work. No uploads, no accounts — just open a page and get the job done.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#tools">Tools</a>
+        <a href="#why">Why local</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 QuietDesk</span>
+      <span>No uploads · No accounts · No tracking</span>
+      <span class="legal">ClearTake’s figures are estimates for guidance only, not tax, legal or financial advice.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
