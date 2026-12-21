@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BindSafe — Private Browser-Only PDF Merger, Splitter &amp; Page Organizer</title>
-<meta name="description" content="Merge, split, reorder, rotate and delete PDF pages right in your browser. BindSafe combines several PDFs into one file, splits by range, every N pages or by file, and never uploads a byte. Free, no sign-up, works offline.">
+<title>Merge &amp; Split PDFs Without Uploading — Free Page Organizer | BindSafe</title>
+<meta name="description" content="Merge and split PDFs without uploading: combine files, split by range or every N pages, and rotate, reorder or delete pages on one thumbnail board. Free.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://fogstudiokr-lgtm.github.io/bindsafe/">
 <meta name="theme-color" content="#F3F0E7">
@@ -48,7 +48,17 @@
     "Shows file size before and after, with a verified page count",
     "No upload, no account, no watermark"
   ],
-  "publisher": { "@type": "Organization", "name": "BindSafe", "url": "https://fogstudiokr-lgtm.github.io/bindsafe/" }
+  "publisher": { "@type": "Organization", "name": "QuietDesk", "url": "https://fogstudiokr-lgtm.github.io/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "QuietDesk", "item": "https://fogstudiokr-lgtm.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "BindSafe", "item": "https://fogstudiokr-lgtm.github.io/bindsafe/" }
+  ]
 }
 </script>
 
@@ -110,7 +120,7 @@
       "name": "Is there a watermark, a sign-up or a daily limit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "None of those. BindSafe is free to use, needs no account and adds nothing to your pages. There is no daily count and no file count limit beyond the 300-page session cap. The page is supported by ads in the two marked slots. Ads cannot see your documents because your files never leave your device."
+        "text": "None of those. BindSafe is free to use, needs no account and adds nothing to your pages. There is no daily count and no file count limit beyond the 300-page session cap. Optional $3 tips keep it running; nothing on the page can see your documents, because your files never leave your device."
       }
     },
     {
@@ -571,6 +581,29 @@ body.is-dragging *{cursor:grabbing !important}
 }
 
 </style>
+<style id="qd-more-css">
+h1 .h1-kw{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);line-height:1.5}
+h1 .h1-kw::before{content:"";width:26px;height:1px;background:var(--gold);flex:none}
+.qd-more{padding:62px 0 66px;background:var(--paper-2);border-top:1px solid var(--line)}
+.qd-more-head{max-width:640px;margin-bottom:26px}
+.qd-more-kicker{margin:0;font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.qd-more h2{margin:10px 0 8px;font-family:var(--display);font-weight:700;font-size:clamp(26px,3vw,36px);line-height:1.08;letter-spacing:-.035em;color:var(--ink)}
+.qd-more-sub{margin:0;color:var(--ink-2);font-size:15px;line-height:1.6}
+.qd-more-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.qd-more-card{display:flex;flex-direction:column;gap:6px;padding:20px 20px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--ink);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.qd-more-card:hover{transform:translateY(-2px);border-color:var(--line-strong);box-shadow:0 20px 34px -26px rgba(16,34,31,.5)}
+.qd-more-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.qd-more-tag{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.qd-more-name{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.03em}
+.qd-more-text{font-size:14px;line-height:1.55;color:var(--ink-2)}
+.qd-more-go{margin-top:auto;padding-top:10px;font-size:13.5px;font-weight:600;color:var(--accent-dark)}
+.qd-more-all a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.qd-more-all{margin:18px 0 0;font-size:14px}
+.qd-more-all a{color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
+.qd-more-all a:hover{color:var(--ink)}
+@media (max-width:820px){.qd-more-grid{grid-template-columns:1fr}}
+@media (max-width:820px){.qd-more{padding:46px 0 50px}}
+</style>
 <style id="ad-slot-hold">/* Ad slots hidden until real ad code is placed */
 .ad-slot{display:none !important}
 </style>
@@ -598,8 +631,7 @@ body.is-dragging *{cursor:grabbing !important}
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <div class="eyebrow">PDF merge · split · organize — 100% in your browser</div>
-        <h1>Every page in its place.<br><em>Nothing leaves this tab.</em></h1>
+        <h1><span class="h1-kw">Merge and split PDFs without uploading</span>Every page in its place.<br><em>Nothing leaves this tab.</em></h1>
         <p class="lede">Combine several PDFs into one tidy file, pull out just the pages you need, turn a sideways scan the right way up, drop a blank sheet and put the rest in order. BindSafe does all of it right here in your browser — your documents are never uploaded, and there is nothing to sign up for.</p>
         <div class="hero-facts">
           <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Files never leave this tab</span>
@@ -959,7 +991,7 @@ body.is-dragging *{cursor:grabbing !important}
         </div>
         <div class="faq-item">
           <button type="button" class="faq-q" aria-expanded="false"><span>Is there a watermark, a sign-up or a daily limit?</span><span class="faq-ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span></button>
-          <div class="faq-a">None of those. BindSafe is free to use, needs no account and adds nothing to your pages. There is no daily count and no file count limit beyond the 300-page session cap. The page is supported by ads in the two marked slots. Ads cannot see your documents because your files never leave your device.</div>
+          <div class="faq-a">None of those. BindSafe is free to use, needs no account and adds nothing to your pages. There is no daily count and no file count limit beyond the 300-page session cap. Optional $3 tips keep it running; nothing on the page can see your documents, because your files never leave your device.</div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-q" aria-expanded="false"><span>Does BindSafe work on a phone or offline?</span><span class="faq-ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span></button>
@@ -982,6 +1014,37 @@ body.is-dragging *{cursor:grabbing !important}
   </div>
 </main>
 
+<section class="qd-more" aria-labelledby="qd-more-title">
+  <div class="wrap">
+    <div class="qd-more-head">
+      <p class="qd-more-kicker">QuietDesk · More tools</p>
+      <h2 id="qd-more-title">More free tools from QuietDesk</h2>
+      <p class="qd-more-sub">Same rules on every page: no upload, no account, no install. Each tool is one page that runs entirely in your browser tab.</p>
+    </div>
+    <div class="qd-more-grid">
+      <a class="qd-more-card" href="../cleartake/" aria-label="Open ClearTake, the freelance take-home pay calculator">
+        <span class="qd-more-tag">Freelance · Finance</span>
+        <span class="qd-more-name">ClearTake</span>
+        <span class="qd-more-text">Freelance take-home pay calculator: enter the take-home you want and see the invoice amount, fees, tax reserve and hourly rate you need.</span>
+        <span class="qd-more-go">Open ClearTake <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="qd-more-card" href="../clearmeta/" aria-label="Open ClearMeta to remove EXIF and GPS metadata from photos">
+        <span class="qd-more-tag">Photos · Privacy</span>
+        <span class="qd-more-name">ClearMeta</span>
+        <span class="qd-more-text">Remove EXIF and GPS metadata from photos without losing quality, then batch resize, convert and download them as a ZIP.</span>
+        <span class="qd-more-go">Open ClearMeta <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="qd-more-card" href="../redactsafe/" aria-label="Open RedactSafe to redact a PDF without uploading">
+        <span class="qd-more-tag">PDF · Privacy</span>
+        <span class="qd-more-name">RedactSafe</span>
+        <span class="qd-more-text">Redact a PDF without uploading: every box is burned into flattened page images, so the hidden text is really gone.</span>
+        <span class="qd-more-go">Open RedactSafe <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+    <p class="qd-more-all"><a href="../">See all QuietDesk tools</a></p>
+  </div>
+</section>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
@@ -998,6 +1061,8 @@ body.is-dragging *{cursor:grabbing !important}
         <a href="#privacy">Privacy</a>
         <a href="#under-the-hood">Under the hood</a>
         <a href="#faq">FAQ</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../about.html">About</a>
       </nav>
     </div>
     <div class="footer-support">

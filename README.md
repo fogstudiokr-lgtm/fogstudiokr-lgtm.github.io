@@ -1,12 +1,37 @@
-# QuietDesk — `fogstudiokr-lgtm.github.io`
+# QuietDesk
 
-The GitHub Pages home of QuietDesk, a small shelf of free tools that run entirely in the browser.
+QuietDesk is a small shelf of free, browser-only tools. Every tool is a single self-contained HTML page that does its work inside your browser tab: your files are never uploaded, there is no account, and there is no server-side code.
 
-- `/` — hub page (`index.html`)
-- `/cleartake/` — ClearTake: freelance take-home & invoice rate calculator
-- `/clearmeta/` — ClearMeta: EXIF/GPS metadata remover and batch image resizer
-- `/redactsafe/` — RedactSafe: client-side PDF redactor
-- `/bindsafe/` — BindSafe: browser-only PDF merger, splitter and page organizer
+**Live site:** https://fogstudiokr-lgtm.github.io/
 
-Every tool is a single self-contained `index.html` plus its `og.png`. No CDN, no server-side code.
-When adding a new tool folder, add its card to the root `index.html` and its URL to `sitemap.xml`, and make sure the tool's `canonical`, `og:url`, `og:image` and `twitter:image` point to `https://fogstudiokr-lgtm.github.io/<slug>/`.
+## Tools
+
+| Tool | What it does | Page |
+| --- | --- | --- |
+| ClearTake | Freelance take-home pay calculator: work backward from the take-home you want to the invoice amount, fees, tax reserve and hourly rate you need. | [/cleartake/](https://fogstudiokr-lgtm.github.io/cleartake/) |
+| ClearMeta | Removes EXIF, GPS, XMP and IPTC metadata from JPG, PNG and WebP photos, then batch resizes, converts and zips them. | [/clearmeta/](https://fogstudiokr-lgtm.github.io/clearmeta/) |
+| RedactSafe | Redacts a PDF for real: each page is flattened to pixels with the boxes burned in, rebuilt as a new PDF with zero recoverable text, and checked. | [/redactsafe/](https://fogstudiokr-lgtm.github.io/redactsafe/) |
+| BindSafe | Merges, splits, reorders, rotates and extracts PDF pages on one thumbnail board. | [/bindsafe/](https://fogstudiokr-lgtm.github.io/bindsafe/) |
+
+## How it works — and how to check it yourself
+
+1. Open any tool and add a file.
+2. Open your browser's developer tools (F12) and pick the Network tab.
+3. Do the work: nothing is uploaded. Once a page has loaded, the tool also keeps working with your connection switched off.
+
+There are no CDNs, no third-party scripts and no analytics. Fonts, icons and the PDF engines are bundled into each page.
+
+## Repository layout
+
+- `index.html` — the QuietDesk hub
+- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/` — the four tools (each a single `index.html` plus `og.png`)
+- `about.html`, `privacy.html` — project and privacy pages
+- `sitemap.xml`, `robots.txt`, IndexNow key file, `404.html`, `.nojekyll`
+
+## Development notes
+
+The site is served by GitHub Pages from `main`. When adding a tool folder, add its card to the root `index.html`, add its URL to `sitemap.xml`, and make sure the tool's `canonical`, `og:url`, `og:image` and `twitter:image` point to `https://fogstudiokr-lgtm.github.io/<slug>/`. Tool pages also carry a "More free tools from QuietDesk" section and footer links to Privacy and About; keep both on new pages.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
