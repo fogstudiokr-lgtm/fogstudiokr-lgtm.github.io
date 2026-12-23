@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QuietDesk — Free Browser-Only Tools for Freelance Math, Photos &amp; PDFs</title>
-<meta name="description" content="Free browser-only tools for PDFs, photos and freelance rates: sign, redact or merge PDFs, remove EXIF and GPS, and calculate your invoice rate. No uploads.">
+<title>QuietDesk — Free Browser-Only Tools for Time Cards, Photos &amp; PDFs</title>
+<meta name="description" content="Free browser-only tools for time cards, PDFs, photos and freelance rates: add up hours with lunch and overtime, sign or redact PDFs, strip EXIF. No uploads.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://fogstudiokr-lgtm.github.io/">
 <meta name="theme-color" content="#F4F0E6">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QuietDesk">
 <meta property="og:title" content="QuietDesk — Small tools that never let go of your files.">
-<meta property="og:description" content="A small shelf of free utilities that run entirely in your browser: invoice math, photo metadata, PDF signing, PDF redaction and PDF page organizing. Zero uploads, no sign-up.">
+<meta property="og:description" content="A small shelf of free utilities that run entirely in your browser: time card math with lunch and overtime, invoice math, photo metadata, PDF signing, PDF redaction and PDF page organizing. Zero uploads, no sign-up.">
 <meta property="og:url" content="https://fogstudiokr-lgtm.github.io/">
 <meta property="og:image" content="https://fogstudiokr-lgtm.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="QuietDesk — Small tools that never let go of your files.">
-<meta name="twitter:description" content="Free browser-only tools for invoices, photo metadata and PDFs — sign, redact, merge. Nothing is uploaded.">
+<meta name="twitter:description" content="Free browser-only tools for time cards, invoices, photo metadata and PDFs — sign, redact, merge. Nothing is uploaded.">
 <meta name="twitter:image" content="https://fogstudiokr-lgtm.github.io/og.png">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -32,7 +32,7 @@
   "name": "QuietDesk",
   "url": "https://fogstudiokr-lgtm.github.io/",
   "inLanguage": "en",
-  "description": "A small shelf of free, browser-only tools for freelancers, photos and PDFs. Files are processed on the device and never uploaded.",
+  "description": "A small shelf of free, browser-only tools for time cards, freelancers, photos and PDFs. Files are processed on the device and never uploaded.",
   "publisher": { "@id": "https://fogstudiokr-lgtm.github.io/#organization" }
 }
 </script>
@@ -83,6 +83,12 @@
       "position": 5,
       "url": "https://fogstudiokr-lgtm.github.io/signsafe/",
       "name": "SignSafe — Sign PDF Without Uploading"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "url": "https://fogstudiokr-lgtm.github.io/clockwick/",
+      "name": "Clockwick — Time Card Calculator With Lunch & Overtime"
     }
   ]
 }
@@ -181,6 +187,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
 .tool-redactsafe{--accent:#C13A25;--accent-ink:#A62E1B;--tint:#FBE7E1}
 .tool-bindsafe{--accent:#C98A1E;--accent-ink:#7E5409;--tint:#FBF0D9}
 .tool-signsafe{--accent:#1E4B8F;--accent-ink:#163B73;--tint:#E3ECF9}
+.tool-clockwick{--accent:#0F5C63;--accent-ink:#0A4247;--tint:#DFF1EF}
 .card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
 .tool-icon{width:44px;height:44px;border-radius:12px;flex:none}
 .tool-tag{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--tint);color:var(--accent-ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
@@ -267,7 +274,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
       <div class="hero-copy">
         <p class="eyebrow">100% Browser-Only · Zero Uploads · Free Forever</p>
         <h1 id="hero-title">Small tools that <em>never let go</em> of your files.</h1>
-        <p class="lede">QuietDesk is a small shelf of free browser-only tools for PDFs, photos and freelance rates. Every tool runs inside this browser tab — your files never leave your device, and there is nothing to sign up for.</p>
+        <p class="lede">QuietDesk is a small shelf of free browser-only tools for time cards, PDFs, photos and freelance rates. Every tool runs inside this browser tab — your files never leave your device, and there is nothing to sign up for.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#tools">Browse the tools</a>
           <a class="btn btn-ghost" href="#why">How it works</a>
@@ -291,7 +298,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
     <div class="wrap">
       <div class="section-head">
         <p class="kicker">The shelf</p>
-        <h2 id="tools-title">Five tools, one quiet desk.</h2>
+        <h2 id="tools-title">Six tools, one quiet desk.</h2>
         <p class="section-sub">Pick what you need. Each tool opens on its own page, keeps working offline once loaded, and never sends your files anywhere.</p>
       </div>
 
@@ -370,6 +377,21 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
             <li>Strip PDF metadata before saving and verify the signed file</li>
           </ul>
           <a class="card-cta" href="./signsafe/">Open SignSafe <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="tool-card tool-clockwick" aria-labelledby="tool-clockwick">
+          <div class="card-top">
+            <svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0F5C63"/><circle cx="16" cy="16" r="9" fill="none" stroke="#F3F0E7" stroke-width="2.2"/><path d="M16 10.5V16l3.8 2.3" fill="none" stroke="#F1BE55" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="tool-tag">Time · Pay</span>
+          </div>
+          <h3 id="tool-clockwick">Clockwick</h3>
+          <p class="tool-desc">Time card calculator with lunch and overtime: type each day's clock-in and clock-out time, take out unpaid breaks and get daily totals, decimal hours, overtime and estimated gross pay on one page. Night shifts and punch rounding are handled too.</p>
+          <ul class="tool-points">
+            <li>Unpaid lunch breaks, two breaks as 30+15, and overnight shifts</li>
+            <li>Weekly overtime over 40 hours or daily overtime over 8, with 5/6/15-minute rounding</li>
+            <li>Print a one-page timesheet, copy a summary or download a CSV</li>
+          </ul>
+          <a class="card-cta" href="./clockwick/">Open Clockwick <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
       </div>
@@ -462,7 +484,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
     <div class="footer-bottom">
       <span>© 2026 QuietDesk</span>
       <span>No uploads · No accounts · No tracking</span>
-      <span class="legal">ClearTake’s figures are estimates for guidance only, not tax, legal or financial advice.</span>
+      <span class="legal">ClearTake and Clockwick figures are estimates for guidance only, not tax, legal, payroll or financial advice.</span>
     </div>
   </div>
 </footer>

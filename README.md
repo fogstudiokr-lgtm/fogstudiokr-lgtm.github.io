@@ -13,6 +13,7 @@ QuietDesk is a small shelf of free, browser-only tools. Every tool is a single s
 | RedactSafe | Redacts a PDF for real: each page is flattened to pixels with the boxes burned in, rebuilt as a new PDF with zero recoverable text, and checked. | [/redactsafe/](https://fogstudiokr-lgtm.github.io/redactsafe/) |
 | BindSafe | Merges, splits, reorders, rotates and extracts PDF pages on one thumbnail board. | [/bindsafe/](https://fogstudiokr-lgtm.github.io/bindsafe/) |
 | SignSafe | Signs and fills a PDF: draw, type or upload a signature, add initials, dates, text and checkmarks, strip metadata, then download a verified signed copy. | [/signsafe/](https://fogstudiokr-lgtm.github.io/signsafe/) |
+| Clockwick | Time card calculator with lunch and overtime: daily totals in h:mm and decimal, punch rounding, weekly or daily overtime, estimated gross pay, print and CSV. | [/clockwick/](https://fogstudiokr-lgtm.github.io/clockwick/) |
 
 ## How it works — and how to check it yourself
 
@@ -25,7 +26,7 @@ There are no CDNs, no third-party scripts and no analytics. Fonts, icons and the
 ## Repository layout
 
 - `index.html` — the QuietDesk hub
-- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/` — the five tools (each a single `index.html` plus `og.png`)
+- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/` — the six tools (each a single `index.html` plus `og.png`)
 - `about.html`, `privacy.html` — project and privacy pages
 - `sitemap.xml`, `robots.txt`, IndexNow key file, `404.html`, `.nojekyll`
 
