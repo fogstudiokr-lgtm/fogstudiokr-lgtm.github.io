@@ -1,6 +1,6 @@
 # QuietDesk
 
-QuietDesk is a small shelf of free, browser-only tools. Every tool is a single self-contained HTML page that does its work inside your browser tab: your files are never uploaded, there is no account, and there is no server-side code. It covers JPG to PDF conversion, invoices and receipts, time cards, PDFs, photos and freelance rates.
+QuietDesk is a small shelf of free, browser-only tools. Every tool is a single self-contained HTML page that does its work inside your browser tab: your files are never uploaded, there is no account, and there is no server-side code. It covers PDF to image conversion, JPG to PDF conversion, invoices and receipts, time cards, PDFs, photos and freelance rates.
 
 **Live site:** https://fogstudiokr-lgtm.github.io/
 
@@ -16,6 +16,7 @@ QuietDesk is a small shelf of free, browser-only tools. Every tool is a single s
 | Clockwick | Time card calculator with lunch and overtime: daily totals in h:mm and decimal, punch rounding, weekly or daily overtime, estimated gross pay, print and CSV. | [/clockwick/](https://fogstudiokr-lgtm.github.io/clockwick/) |
 | Duenook | Free invoice and receipt generator: line items, discount, tax, shipping, logo, live preview and a real Letter or A4 PDF download with selectable text. | [/duenook/](https://fogstudiokr-lgtm.github.io/duenook/) |
 | Snapwick | JPG to PDF converter for JPG, PNG and WebP photos: reorder, rotate, Fit to image / Letter / A4 / Legal, margins, Original/High/Medium/Small quality and downscale, with EXIF and GPS metadata stripped before embedding. | [/snapwick/](https://fogstudiokr-lgtm.github.io/snapwick/) |
+| PagePress | PDF to JPG, PNG and WebP converter: page thumbnails with selection, 1x / 2x / 3x (72 / 144 / 216 dpi), quality 40–100, file name prefix, single downloads or one ZIP built in the browser. | [/pagepress/](https://fogstudiokr-lgtm.github.io/pagepress/) |
 
 ## How it works — and how to check it yourself
 
@@ -28,7 +29,7 @@ There are no CDNs, no third-party scripts and no analytics. Fonts, icons and the
 ## Repository layout
 
 - `index.html` — the QuietDesk hub
-- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/` — the eight tools (each a single `index.html` plus `og.png`)
+- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/`, `pagepress/` — the nine tools (each a single `index.html` plus `og.png`)
 - `about.html`, `privacy.html` — project and privacy pages
 - `sitemap.xml`, `robots.txt`, IndexNow key file, `404.html`, `.nojekyll`
 

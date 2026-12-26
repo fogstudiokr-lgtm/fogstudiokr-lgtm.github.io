@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QuietDesk — Free Browser-Only JPG to PDF, Invoice &amp; PDF Tools</title>
-<meta name="description" content="Free browser-only tools for photos, PDFs, invoices and time cards: JPG to PDF, sign or redact PDFs, make an invoice, add up hours, strip EXIF. No uploads.">
+<title>QuietDesk — Free Browser-Only PDF to JPG, JPG to PDF &amp; Invoice Tools</title>
+<meta name="description" content="Free browser-only tools for PDFs, photos and time cards: PDF to JPG, JPG to PDF, sign or redact PDFs, invoices, hours, EXIF removal. No uploads.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://fogstudiokr-lgtm.github.io/">
 <meta name="theme-color" content="#F4F0E6">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QuietDesk">
 <meta property="og:title" content="QuietDesk — Small tools that never let go of your files.">
-<meta property="og:description" content="A small shelf of free utilities that run entirely in your browser: a JPG, PNG and WebP to PDF converter, an invoice and receipt generator, time card math with lunch and overtime, photo metadata, PDF signing, PDF redaction and PDF page organizing. Zero uploads, no sign-up.">
+<meta property="og:description" content="A small shelf of free utilities that run entirely in your browser: a PDF to JPG, PNG and WebP converter, a JPG, PNG and WebP to PDF converter, an invoice and receipt generator, time card math with lunch and overtime, photo metadata, PDF signing, PDF redaction and PDF page organizing. Zero uploads, no sign-up.">
 <meta property="og:url" content="https://fogstudiokr-lgtm.github.io/">
 <meta property="og:image" content="https://fogstudiokr-lgtm.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="QuietDesk — Small tools that never let go of your files.">
-<meta name="twitter:description" content="Free browser-only tools for photos, PDFs, time cards and invoices — JPG to PDF, make an invoice, sign, redact, merge. Nothing is uploaded.">
+<meta name="twitter:description" content="Free browser-only tools for PDFs, photos, time cards and invoices — PDF to JPG, JPG to PDF, make an invoice, sign, redact, merge. Nothing is uploaded.">
 <meta name="twitter:image" content="https://fogstudiokr-lgtm.github.io/og.png">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -101,6 +101,12 @@
       "position": 8,
       "url": "https://fogstudiokr-lgtm.github.io/snapwick/",
       "name": "Snapwick — JPG to PDF Converter (JPG, PNG & WebP to PDF)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "url": "https://fogstudiokr-lgtm.github.io/pagepress/",
+      "name": "PagePress — PDF to JPG, PNG & WebP Converter"
     }
   ]
 }
@@ -202,6 +208,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
 .tool-clockwick{--accent:#0F5C63;--accent-ink:#0A4247;--tint:#DFF1EF}
 .tool-duenook{--accent:#5B3A6E;--accent-ink:#3E2549;--tint:#EFE6F3}
 .tool-snapwick{--accent:#B6462B;--accent-ink:#7C2C16;--tint:#F7E6DE}
+.tool-pagepress{--accent:#29548F;--accent-ink:#1B3A68;--tint:#E4EBF6}
 .card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
 .tool-icon{width:44px;height:44px;border-radius:12px;flex:none}
 .tool-tag{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--tint);color:var(--accent-ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
@@ -312,7 +319,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
     <div class="wrap">
       <div class="section-head">
         <p class="kicker">The shelf</p>
-        <h2 id="tools-title">Eight tools, one quiet desk.</h2>
+        <h2 id="tools-title">Nine tools, one quiet desk.</h2>
         <p class="section-sub">Pick what you need. Each tool opens on its own page, keeps working offline once loaded, and never sends your files anywhere.</p>
       </div>
 
@@ -436,6 +443,21 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
             <li>EXIF, GPS and XMP removed before embedding — nothing uploaded</li>
           </ul>
           <a class="card-cta" href="./snapwick/">Open Snapwick <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="tool-card tool-pagepress" aria-labelledby="tool-pagepress">
+          <div class="card-top">
+            <svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#29548F"/><path d="M6.5 6h9l2.8 2.8V21.5H6.5z" fill="#F7F3E8"/><path d="M9 11.4h5.6M9 14.4h5.6M9 17.4h3.4" stroke="#29548F" stroke-width="1.3" stroke-linecap="round" fill="none"/><rect x="17.6" y="8.6" width="8.6" height="6.8" rx="1.6" fill="#E7B24E"/><circle cx="20.5" cy="11" r="1.05" fill="#29548F"/><rect x="19.4" y="17" width="7.6" height="6.4" rx="1.5" fill="#F7F3E8"/><path d="M21 21.6l1.6-1.6 1-.9 1.6 1.4" fill="none" stroke="#29548F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="tool-tag">PDF · Images</span>
+          </div>
+          <h3 id="tool-pagepress">PagePress</h3>
+          <p class="tool-desc">PDF to JPG, PNG and WebP converter: open a PDF, untick the pages you do not need, pick 72, 144 or 216 dpi, set quality and a file name prefix, then download each image or take them all in one ZIP.</p>
+          <ul class="tool-points">
+            <li>Page thumbnails with individual, all or none selection</li>
+            <li>PNG, JPG or WebP at 1x, 2x or 3x — quality slider 40 to 100</li>
+            <li>Single images or one ZIP, built in the tab — nothing uploaded</li>
+          </ul>
+          <a class="card-cta" href="./pagepress/">Open PagePress <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
       </div>
