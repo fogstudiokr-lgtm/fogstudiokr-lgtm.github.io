@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fogstudiokr-lgtm.github.io/sitemap.xml
+Sitemap: https://fogstudiokr-lgtm.github.io/sitemap.txt
