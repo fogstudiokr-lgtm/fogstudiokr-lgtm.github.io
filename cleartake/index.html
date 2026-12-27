@@ -602,6 +602,7 @@ h1 .h1-kw::before{content:"";width:22px;height:1px;background:var(--pine);flex:n
 @media (max-width:820px){.qd-more{padding:48px 0 52px}}
 /* ---------- Client Operations Kit ---------- */
 .qd-kit{padding:26px 0 28px;background:var(--paper);border-top:1px solid var(--line)}
+.qd-kit-list{display:grid;gap:14px}
 .qd-kit-card{position:relative;display:flex;align-items:center;justify-content:space-between;gap:18px 28px;padding:22px 26px 22px 30px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--ink);overflow:hidden;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
 .qd-kit-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--accent-dark,var(--pine-deep,var(--blue-dark,#1C3D32)))}
 .qd-kit-card:hover{transform:translateY(-2px);border-color:var(--line-strong,var(--line-2,var(--line)));box-shadow:0 20px 34px -26px rgba(18,24,38,.5)}
@@ -1006,14 +1007,24 @@ h1 .h1-kw::before{content:"";width:22px;height:1px;background:var(--pine);flex:n
 <!-- QuietDesk Client Operations Kit (paid kit, linked on Gumroad) -->
 <section class="qd-kit" aria-labelledby="qd-kit-title">
   <div class="wrap">
-    <a class="qd-kit-card" href="https://fogstudio.gumroad.com/l/client-ops-kit" target="_blank" rel="noopener noreferrer">
-      <span class="qd-kit-copy">
-        <span class="qd-kit-kicker">QuietDesk · Client Operations Kit</span>
-        <span class="qd-kit-title" id="qd-kit-title">Need client contracts, proposals &amp; invoice templates?</span>
-        <span class="qd-kit-sub">Put your rate to work — the Freelancer &amp; Small Studio Client Operations Kit has the proposal, service agreement and invoice templates to match, plus 3 trackers. $12, one-time.</span>
-      </span>
-      <span class="qd-kit-go">See the kit · $12 <span class="arrow" aria-hidden="true">→</span></span>
-    </a>
+    <div class="qd-kit-list">
+      <a class="qd-kit-card" href="https://fogstudio.gumroad.com/l/timesheet-payroll-kit" target="_blank" rel="noopener noreferrer">
+        <span class="qd-kit-copy">
+          <span class="qd-kit-kicker">QuietDesk · Timesheet &amp; Payroll Prep Kit</span>
+          <span class="qd-kit-title" id="qd-kit-title">Turn a week of punches into a clean payday.</span>
+          <span class="qd-kit-sub">Small Team Timesheet, Overtime &amp; Payroll Prep Kit — a 16-page playbook, 3 workbooks (.xlsx) for hours, overtime and payroll, 4 documents (.docx) for policy and notices, and an offline paystub generator. $15, one-time.</span>
+        </span>
+        <span class="qd-kit-go">See the kit · $15 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+      <a class="qd-kit-card" href="https://fogstudio.gumroad.com/l/client-ops-kit" target="_blank" rel="noopener noreferrer">
+        <span class="qd-kit-copy">
+          <span class="qd-kit-kicker">QuietDesk · Client Operations Kit</span>
+          <span class="qd-kit-title">Need client contracts, proposals &amp; invoice templates?</span>
+          <span class="qd-kit-sub">Put your rate to work — the Freelancer &amp; Small Studio Client Operations Kit has the proposal, service agreement and invoice templates to match, plus 3 trackers. $12, one-time.</span>
+        </span>
+        <span class="qd-kit-go">See the kit · $12 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
   </div>
 </section>
 
