@@ -17,6 +17,7 @@ QuietDesk is a small shelf of free, browser-only tools. Every tool is a single s
 | Duenook | Free invoice and receipt generator: line items, discount, tax, shipping, logo, live preview and a real Letter or A4 PDF download with selectable text. | [/duenook/](https://fogstudiokr-lgtm.github.io/duenook/) |
 | Snapwick | JPG to PDF converter for JPG, PNG and WebP photos: reorder, rotate, Fit to image / Letter / A4 / Legal, margins, Original/High/Medium/Small quality and downscale, with EXIF and GPS metadata stripped before embedding. | [/snapwick/](https://fogstudiokr-lgtm.github.io/snapwick/) |
 | PagePress | PDF to JPG, PNG and WebP converter: page thumbnails with selection, 1x / 2x / 3x (72 / 144 / 216 dpi), quality 40–100, file name prefix, single downloads or one ZIP built in the browser. | [/pagepress/](https://fogstudiokr-lgtm.github.io/pagepress/) |
+| CertNook | COI expiry tracker for subcontractors and vendors: GL, Workers' Comp and Auto expiry dates and limits, expired / 7 / 14 / 30 day status, limit shortfall flags, renewal email drafts, CSV import with column mapping, Renew +1 year, audit CSV, JSON backup, 1-page print. Saved in this browser's localStorage. | [/certnook/](https://fogstudiokr-lgtm.github.io/certnook/) |
 
 ## How it works — and how to check it yourself
 
@@ -29,7 +30,7 @@ There are no CDNs, no third-party scripts and no analytics. Fonts, icons and the
 ## Repository layout
 
 - `index.html` — the QuietDesk hub
-- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/`, `pagepress/` — the nine tools (each a single `index.html` plus `og.png`)
+- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/`, `pagepress/`, `certnook/` — the ten tools (each a single `index.html` plus `og.png`)
 - `about.html`, `privacy.html` — project and privacy pages
 - `sitemap.xml`, `robots.txt`, IndexNow key file, `404.html`, `.nojekyll`
 

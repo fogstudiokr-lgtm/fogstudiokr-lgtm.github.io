@@ -29,7 +29,7 @@
   "@type": "WebPage",
   "name": "Privacy Policy — QuietDesk",
   "url": "https://fogstudiokr-lgtm.github.io/privacy.html",
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-29",
   "isPartOf": { "@type": "WebSite", "name": "QuietDesk", "url": "https://fogstudiokr-lgtm.github.io/" },
   "publisher": { "@type": "Organization", "name": "QuietDesk", "url": "https://fogstudiokr-lgtm.github.io/" }
 }
@@ -143,6 +143,7 @@ h1{margin:16px 0 18px;font-family:var(--serif);font-weight:400;font-size:clamp(3
       <section>
         <h2>Files you open in a tool</h2>
         <p>When you add a photo or PDF to a tool, your browser reads the file from your device into the page’s memory. Everything the tool does next — reading metadata, resizing, redacting, merging, signing, rebuilding the output file — runs as JavaScript in that same tab. No copy of the file is sent over the network. Clockwick works the same way: the times and pay rate you type are used for the maths in the tab and are never stored or sent. Duenook works the same way too: the invoice and receipt fields, the logo you pick and the PDF it writes all stay in the tab’s memory, with nothing saved in browser storage and nothing uploaded. Snapwick is no different: the photos you drop in are read from your device, decoded, stripped of EXIF/GPS metadata and written into a PDF entirely in the tab’s memory — nothing is sent or stored, and the photos are gone when the tab closes. PagePress works the same way: the PDF you open is read into the tab, each chosen page is drawn on a canvas and encoded into PNG, JPG or WebP images in memory, and the ZIP is assembled there too — nothing is uploaded, and the images are gone when the tab closes.</p>
+        <p>CertNook is the one exception to “nothing is kept after you close the tab”: the subcontractor list, insurance dates, coverage limits, contacts and the requirements you set are saved in this browser’s own storage (localStorage, key <code>certnook.v1</code>) on your device, so they are still there when you come back on the same browser and device. That data is never uploaded and is not in any cookie. <b>Clear all</b> inside CertNook removes the saved list, and clearing this site’s data in your browser removes everything; “Export JSON backup” gives you a copy you can restore later.</p>
         <p>When you close or reload the tab, the working copy in memory is gone. Files you download are saved by your browser to your own device (usually the Downloads folder) and stay there until you delete them.</p>
       </section>
 
@@ -202,6 +203,7 @@ h1{margin:16px 0 18px;font-family:var(--serif);font-weight:400;font-size:clamp(3
         <a href="duenook/">Duenook</a>
         <a href="snapwick/">Snapwick</a>
         <a href="pagepress/">PagePress</a>
+        <a href="certnook/">CertNook</a>
         <a href="about.html">About</a>
         <a href="privacy.html">Privacy</a>
       </nav>

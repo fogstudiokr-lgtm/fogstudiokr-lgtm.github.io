@@ -8,5 +8,6 @@ https://fogstudiokr-lgtm.github.io/clockwick/
 https://fogstudiokr-lgtm.github.io/duenook/
 https://fogstudiokr-lgtm.github.io/snapwick/
 https://fogstudiokr-lgtm.github.io/pagepress/
+https://fogstudiokr-lgtm.github.io/certnook/
 https://fogstudiokr-lgtm.github.io/about.html
 https://fogstudiokr-lgtm.github.io/privacy.html
