@@ -2921,11 +2921,22 @@ h2 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--acc
   function handleCsvFile(file) {
     if (!file) return;
     if (!file.size) { setNotice([file.name + ' is empty (0 bytes) — there is nothing to import.'], 'warn'); toast('That CSV file is empty.'); return; }
+    if (/\.(xlsx|xls|xlsm|xlsb|ods|numbers)$/i.test(file.name || '')) {
+      setNotice([file.name + ' is a spreadsheet workbook, not a CSV. Open it in your spreadsheet app and use “Save As” → CSV (UTF-8), then import that file here.'], 'warn');
+      toast('That file is a workbook — save it as CSV first.');
+      return;
+    }
     if (file.size > 5 * 1024 * 1024) { setNotice([file.name + ' is ' + Math.round(file.size / 1024 / 1024) + ' MB — please import a CSV under 5 MB (split the list into two files).'], 'warn'); return; }
     var reader = new FileReader();
     reader.onerror = function () { setNotice([file.name + ' could not be read from disk. Try again or pick a different file.'], 'warn'); };
     reader.onload = function () {
-      var parsed = parseCSV(String(reader.result || ''));
+      var text = String(reader.result || '');
+      if (text.indexOf('\u0000') !== -1 || text.indexOf('\uFFFD') !== -1) {
+        setNotice([file.name + ' is not UTF-8 text (it may have been saved as UTF-16 or in another encoding). Save it as “CSV UTF-8” in your spreadsheet app and import again.'], 'warn');
+        toast('That file is not UTF-8 text.');
+        return;
+      }
+      var parsed = parseCSV(text);
       if (!parsed.rows.length) { setNotice([file.name + ' has no rows to import. Export a CSV template from this page to see the expected layout.'], 'warn'); toast('No rows found in that CSV.'); return; }
       if (parsed.rows.length < 2) { setNotice([file.name + ' has a column-name row but no data rows. Add at least one subcontractor row and import again.'], 'warn'); toast('That CSV has no data rows.'); return; }
       setNotice([]);
