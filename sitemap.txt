@@ -10,5 +10,6 @@ https://fogstudiokr-lgtm.github.io/snapwick/
 https://fogstudiokr-lgtm.github.io/pagepress/
 https://fogstudiokr-lgtm.github.io/certnook/
 https://fogstudiokr-lgtm.github.io/stayaudit/
+https://fogstudiokr-lgtm.github.io/cratewatch/
 https://fogstudiokr-lgtm.github.io/about.html
 https://fogstudiokr-lgtm.github.io/privacy.html

@@ -1,6 +1,6 @@
 # QuietDesk
 
-QuietDesk is a small shelf of free, browser-only tools. Every tool is a single self-contained HTML page that does its work inside your browser tab: your files are never uploaded, there is no account, and there is no server-side code. It covers PDF to image conversion, JPG to PDF conversion, invoices and receipts, time cards, PDFs, photos and freelance rates.
+QuietDesk is a small shelf of free, browser-only tools. Every tool is a single self-contained HTML page that does its work inside your browser tab: your files are never uploaded, there is no account, and there is no server-side code. It covers PDF to image conversion, JPG to PDF conversion, invoices and receipts, time cards, PDFs, photos, freelance rates, insurance certificates and restaurant vendor price tracking.
 
 **Live site:** https://fogstudiokr-lgtm.github.io/
 
@@ -19,6 +19,7 @@ QuietDesk is a small shelf of free, browser-only tools. Every tool is a single s
 | PagePress | PDF to JPG, PNG and WebP converter: page thumbnails with selection, 1x / 2x / 3x (72 / 144 / 216 dpi), quality 40–100, file name prefix, single downloads or one ZIP built in the browser. | [/pagepress/](https://fogstudiokr-lgtm.github.io/pagepress/) |
 | CertNook | COI expiry tracker for subcontractors and vendors: GL, Workers' Comp and Auto expiry dates and limits, expired / 7 / 14 / 30 day status, limit shortfall flags, renewal email drafts, CSV import with column mapping, Renew +1 year, audit CSV, JSON backup, 1-page print. Saved in this browser's localStorage. | [/certnook/](https://fogstudiokr-lgtm.github.io/certnook/) |
 | StayAudit | OTA commission statement checker: Booking.com or Expedia CSV export or pasted table with column auto-detection and manual mapping, contract rate 10–25%, flags cancelled stays, no-shows, duplicates, tax or breakfast in the base and above-rate fees, objection letter with copy, flagged CSV and print report. | [/stayaudit/](https://fogstudiokr-lgtm.github.io/stayaudit/) |
+| CrateWatch | Vendor price creep tracker for restaurants: upload or paste distributor invoices (auto column detection + manual mapping), flags unit price increases at a 5% or 10% threshold, shrinkflation via pack-size math, and new or raised delivery/fuel/small-order fees; annual added spend, renegotiation email with one-click copy, editable ledger, CSV report, ledger CSV, print report and JSON backup. Saved in this browser's localStorage. | [/cratewatch/](https://fogstudiokr-lgtm.github.io/cratewatch/) |
 
 ## How it works — and how to check it yourself
 
@@ -31,7 +32,7 @@ There are no CDNs, no third-party scripts and no analytics. Fonts, icons and the
 ## Repository layout
 
 - `index.html` — the QuietDesk hub
-- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/`, `pagepress/`, `certnook/`, `stayaudit/` — the eleven tools (each a single `index.html` plus `og.png`)
+- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/`, `pagepress/`, `certnook/`, `stayaudit/`, `cratewatch/` — the twelve tools (each a single `index.html` plus `og.png`)
 - `about.html`, `privacy.html` — project and privacy pages
 - `sitemap.xml`, `robots.txt`, IndexNow key file, `404.html`, `.nojekyll`
 
