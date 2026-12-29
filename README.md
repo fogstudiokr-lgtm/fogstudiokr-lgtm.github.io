@@ -1,6 +1,6 @@
 # QuietDesk
 
-QuietDesk is a small shelf of free, browser-only tools. Every tool is a single self-contained HTML page that does its work inside your browser tab: your files are never uploaded, there is no account, and there is no server-side code. It covers PDF to image conversion, JPG to PDF conversion, invoices and receipts, time cards, PDFs, photos, freelance rates, insurance certificates and restaurant vendor price tracking.
+QuietDesk is a small shelf of free, browser-only tools. Every tool is a single self-contained HTML page that does its work inside your browser tab: your files are never uploaded, there is no account, and there is no server-side code. It covers PDF to image conversion, JPG to PDF conversion, invoices and receipts, time cards, PDFs, photos, freelance rates, insurance certificates, restaurant vendor price tracking, and restaurant plate costs and menu margins.
 
 **Live site:** https://fogstudiokr-lgtm.github.io/
 
@@ -20,6 +20,7 @@ QuietDesk is a small shelf of free, browser-only tools. Every tool is a single s
 | CertNook | COI expiry tracker for subcontractors and vendors: GL, Workers' Comp and Auto expiry dates and limits, expired / 7 / 14 / 30 day status, limit shortfall flags, renewal email drafts, CSV import with column mapping, Renew +1 year, audit CSV, JSON backup, 1-page print. Saved in this browser's localStorage. | [/certnook/](https://fogstudiokr-lgtm.github.io/certnook/) |
 | StayAudit | OTA commission statement checker: Booking.com or Expedia CSV export or pasted table with column auto-detection and manual mapping, contract rate 10–25%, flags cancelled stays, no-shows, duplicates, tax or breakfast in the base and above-rate fees, objection letter with copy, flagged CSV and print report. | [/stayaudit/](https://fogstudiokr-lgtm.github.io/stayaudit/) |
 | CrateWatch | Vendor price creep tracker for restaurants: upload or paste distributor invoices (auto column detection + manual mapping), flags unit price increases at a 5% or 10% threshold, shrinkflation via pack-size math, and new or raised delivery/fuel/small-order fees; annual added spend, renegotiation email with one-click copy, editable ledger, CSV report, ledger CSV, print report and JSON backup. Saved in this browser's localStorage. | [/cratewatch/](https://fogstudiokr-lgtm.github.io/cratewatch/) |
+| PlateMargin | Restaurant plate cost and menu margin calculator: ingredient purchase price, pack size, unit conversion (lb, oz, kg, g, L, ml, fl oz, cup, qt, gal, ea, dozen), usage and yield %, plate cost, food cost % at your price, suggested menu price for a 25–35% target with .50 / $1 / .99 / .49 rounding, contribution margin, weekly to monthly sales, menu mix summary with weighted food cost, menu and recipe CSV, JSON backup, 1-page recipe cost sheet and menu summary. Saved in this browser's localStorage. | [/platemargin/](https://fogstudiokr-lgtm.github.io/platemargin/) |
 
 ## How it works — and how to check it yourself
 
@@ -32,7 +33,7 @@ There are no CDNs, no third-party scripts and no analytics. Fonts, icons and the
 ## Repository layout
 
 - `index.html` — the QuietDesk hub
-- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/`, `pagepress/`, `certnook/`, `stayaudit/`, `cratewatch/` — the twelve tools (each a single `index.html` plus `og.png`)
+- `cleartake/`, `clearmeta/`, `redactsafe/`, `bindsafe/`, `signsafe/`, `clockwick/`, `duenook/`, `snapwick/`, `pagepress/`, `certnook/`, `stayaudit/`, `cratewatch/`, `platemargin/` — the thirteen tools (each a single `index.html` plus `og.png`)
 - `about.html`, `privacy.html` — project and privacy pages
 - `sitemap.xml`, `robots.txt`, IndexNow key file, `404.html`, `.nojekyll`
 

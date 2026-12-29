@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>QuietDesk — Free Browser-Only PDF, Invoice, Timesheet &amp; OTA Commission Tools</title>
-<meta name="description" content="Free browser-only tools: PDF to JPG, JPG to PDF, sign or redact PDFs, invoices, time cards, OTA commission audit and COI tracking and restaurant vendor price tracking. No uploads.">
+<title>QuietDesk — Free Browser-Only PDF, Invoice, Timesheet &amp; Plate Cost Tools</title>
+<meta name="description" content="Free browser-only tools: PDF to JPG, JPG to PDF, sign or redact PDFs, invoices, time cards, OTA commission audit, COI tracking, restaurant vendor price tracking and a plate cost &amp; menu margin calculator. No uploads.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://fogstudiokr-lgtm.github.io/">
 <meta name="theme-color" content="#F4F0E6">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QuietDesk">
 <meta property="og:title" content="QuietDesk — Small tools that never let go of your files.">
-<meta property="og:description" content="A small shelf of free utilities that run entirely in your browser: a restaurant vendor price creep tracker, a PDF to JPG, PNG and WebP converter, a JPG, PNG and WebP to PDF converter, an invoice and receipt generator, time card math with lunch and overtime, an OTA commission statement checker, COI expiry tracking, photo metadata, PDF signing, PDF redaction and PDF page organizing. Zero uploads, no sign-up.">
+<meta property="og:description" content="A small shelf of free utilities that run entirely in your browser: a restaurant plate cost and menu margin calculator, a restaurant vendor price creep tracker, a PDF to JPG, PNG and WebP converter, a JPG, PNG and WebP to PDF converter, an invoice and receipt generator, time card math with lunch and overtime, an OTA commission statement checker, COI expiry tracking, photo metadata, PDF signing, PDF redaction and PDF page organizing. Zero uploads, no sign-up.">
 <meta property="og:url" content="https://fogstudiokr-lgtm.github.io/">
 <meta property="og:image" content="https://fogstudiokr-lgtm.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="QuietDesk — Small tools that never let go of your files.">
-<meta name="twitter:description" content="Free browser-only tools for PDFs, photos, time cards, invoices, OTA commission statements and vendor price creep — PDF to JPG, JPG to PDF, make an invoice, check OTA fees, sign, redact, merge. Nothing is uploaded.">
+<meta name="twitter:description" content="Free browser-only tools for PDFs, photos, time cards, invoices, OTA commission statements, vendor price creep and restaurant plate costs — PDF to JPG, JPG to PDF, make an invoice, check OTA fees, sign, redact, merge. Nothing is uploaded.">
 <meta name="twitter:image" content="https://fogstudiokr-lgtm.github.io/og.png">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -125,6 +125,12 @@
       "position": 12,
       "url": "https://fogstudiokr-lgtm.github.io/cratewatch/",
       "name": "CrateWatch — Vendor Price Creep Tracker for Restaurants"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "url": "https://fogstudiokr-lgtm.github.io/platemargin/",
+      "name": "PlateMargin — Restaurant Plate Cost & Menu Margin Calculator"
     }
   ]
 }
@@ -230,6 +236,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
 .tool-certnook{--accent:#1E5B54;--accent-ink:#123C37;--tint:#E1EFEC}
 .tool-stayaudit{--accent:#7A2E45;--accent-ink:#501D2D;--tint:#F4E4E9}
 .tool-cratewatch{--accent:#3E5C36;--accent-ink:#2A4025;--tint:#E9F0E3}
+.tool-platemargin{--accent:#A83A24;--accent-ink:#7C2716;--tint:#F7E5DD}
 .card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
 .tool-icon{width:44px;height:44px;border-radius:12px;flex:none}
 .tool-tag{display:inline-block;padding:5px 11px;border-radius:999px;background:var(--tint);color:var(--accent-ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
@@ -250,6 +257,23 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
 .ad-label{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
 .ad-unit{width:100%;min-height:96px;display:grid;place-items:center;border:1px dashed var(--line-strong);border-radius:14px;background:rgba(252,250,244,.55);color:var(--ink-3);font-size:13px;letter-spacing:.02em;text-align:center;padding:12px}
 
+/* ---------- By the work you do ---------- */
+.who-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,20px)}
+.who-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px 20px;position:relative;overflow:hidden}
+.who-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--who)}
+.who-card.who-freelance{--who:#1E6B52}
+.who-card.who-contractors{--who:#1E5B54}
+.who-card.who-hosts{--who:#7A2E45}
+.who-card.who-restaurants{--who:#A83A24}
+.who-kick{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3)}
+.who-card h3{margin:8px 0 8px;font-family:var(--serif);font-weight:400;font-size:clamp(23px,2.2vw,28px);line-height:1.1;letter-spacing:-.012em}
+.who-card > p{margin:0 0 14px;color:var(--ink-2);font-size:14px;line-height:1.55}
+.who-list{list-style:none;margin:0;padding:13px 0 0;display:grid;gap:9px;border-top:1px solid var(--line)}
+.who-list li{font-size:13.5px;line-height:1.45;color:var(--ink-2)}
+.who-list a{font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--who);text-decoration-thickness:1.5px;text-underline-offset:3px}
+.who-list a:hover{color:var(--who)}
+@media (max-width:1000px){.who-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.who-grid{grid-template-columns:1fr}}
 /* ---------- Why local ---------- */
 .why-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
 .why-card{padding-top:18px;border-top:1px solid var(--line-strong)}
@@ -320,6 +344,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="#tools">Tools</a>
+      <a href="#by-work">By role</a>
       <a href="#why">Why local</a>
       <a href="#support">Support</a>
     </nav>
@@ -358,7 +383,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
     <div class="wrap">
       <div class="section-head">
         <p class="kicker">The shelf</p>
-        <h2 id="tools-title">Twelve tools, one quiet desk.</h2>
+        <h2 id="tools-title">Thirteen tools, one quiet desk.</h2>
         <p class="section-sub">Pick what you need. Each tool opens on its own page, keeps working offline once loaded, and never sends your files anywhere.</p>
       </div>
 
@@ -546,6 +571,21 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
           <a class="card-cta" href="./cratewatch/">Open CrateWatch <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
+        <article class="tool-card tool-platemargin" aria-labelledby="tool-platemargin">
+          <div class="card-top">
+            <svg class="tool-icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#A83A24"/><circle cx="16" cy="16" r="9.6" fill="#F8F3E7"/><circle cx="16" cy="16" r="6" fill="none" stroke="#A83A24" stroke-width="1.6"/><path d="M16 16V6.4a9.6 9.6 0 0 1 8.9 6Z" fill="#E0A63A"/><circle cx="16" cy="16" r="1.9" fill="#A83A24"/></svg>
+            <span class="tool-tag">Restaurant · Menu cost</span>
+          </div>
+          <h3 id="tool-platemargin">PlateMargin</h3>
+          <p class="tool-desc">Restaurant plate cost and menu margin calculator: enter each ingredient's purchase price, pack size, usage and yield to see the real cost of one plate, the food cost at your price, a suggested menu price for a 25–35% target, contribution margin and the month's profit.</p>
+          <ul class="tool-points">
+            <li>Unit conversion across lb, oz, kg, g, L, ml, fl oz, cup, qt, gal, ea and dozen, with yield % and trim loss</li>
+            <li>Suggested menu price from your target food cost (25–35%) with .50, $1, .99 or .49 rounding</li>
+            <li>Menu mix summary, monthly projection, CSV, JSON backup and a one-page recipe cost sheet — saved in this browser</li>
+          </ul>
+          <a class="card-cta" href="./platemargin/">Open PlateMargin <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
       </div>
 
       <!-- Ad slot: hub leaderboard, below the tool cards. Replace the placeholder inside .ad-unit with your responsive ad unit code; keep the .ad-slot wrapper and label. -->
@@ -584,6 +624,63 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
         </div>
       </div>
 
+    </div>
+  </section>
+
+  <section class="section" id="by-work" aria-labelledby="bywho-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">By the work you do</p>
+        <h2 id="bywho-title">Tools for freelancers, contractors, hosts and restaurants.</h2>
+        <p class="section-sub">Four bundles for the work that piles up around the job — paperwork, hours, certificates and menu costs. Every link opens a free tool that runs in this browser tab.</p>
+      </div>
+      <div class="who-grid">
+        <article class="who-card who-freelance">
+          <p class="who-kick">Freelancers</p>
+          <h3>Get paid what you meant to.</h3>
+          <p>Work back from the take-home you want, send an invoice, sign the contract — no printing, no uploading.</p>
+          <ul class="who-list">
+            <li><a href="./cleartake/">ClearTake</a> — invoice amount for the take-home you want</li>
+            <li><a href="./duenook/">Duenook</a> — invoice &amp; receipt PDFs</li>
+            <li><a href="./signsafe/">SignSafe</a> — sign and fill a PDF</li>
+            <li><a href="./redactsafe/">RedactSafe</a> — black out a PDF for real</li>
+            <li><a href="./bindsafe/">BindSafe</a> — merge and split PDFs</li>
+          </ul>
+        </article>
+        <article class="who-card who-contractors">
+          <p class="who-kick">Contractors &amp; crews</p>
+          <h3>Keep the crew's paperwork current.</h3>
+          <p>Certificate dates, time cards and invoices in one place — before a client or an auditor asks.</p>
+          <ul class="who-list">
+            <li><a href="./certnook/">CertNook</a> — COI expiry tracker for subcontractors</li>
+            <li><a href="./clockwick/">Clockwick</a> — time card with lunch &amp; overtime</li>
+            <li><a href="./duenook/">Duenook</a> — invoices for progress billing</li>
+            <li><a href="./pagepress/">PagePress</a> — turn a PDF into JPG, PNG or WebP</li>
+          </ul>
+        </article>
+        <article class="who-card who-hosts">
+          <p class="who-kick">Hosts &amp; small stays</p>
+          <h3>Check what the channel really charged.</h3>
+          <p>Audit the OTA statement, keep vendor certificates in order and share a PDF page as an image.</p>
+          <ul class="who-list">
+            <li><a href="./stayaudit/">StayAudit</a> — OTA commission statement checker</li>
+            <li><a href="./certnook/">CertNook</a> — vendor COI expiry tracker</li>
+            <li><a href="./pagepress/">PagePress</a> — PDF statement to images</li>
+            <li><a href="./duenook/">Duenook</a> — invoices &amp; receipts</li>
+          </ul>
+        </article>
+        <article class="who-card who-restaurants">
+          <p class="who-kick">Restaurants &amp; cafés</p>
+          <h3>Price every plate from the cost up.</h3>
+          <p>Cost each dish with yield and trim loss, catch supplier price creep, and keep menu prices tied to real numbers.</p>
+          <ul class="who-list">
+            <li><a href="./platemargin/">PlateMargin</a> — plate cost &amp; menu margin calculator</li>
+            <li><a href="./cratewatch/">CrateWatch</a> — vendor price creep tracker</li>
+            <li><a href="./duenook/">Duenook</a> — catering invoices &amp; receipts</li>
+            <li><a href="./clockwick/">Clockwick</a> — staff hours &amp; overtime</li>
+          </ul>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -666,7 +763,7 @@ h2{margin:10px 0 12px;font-family:var(--serif);font-weight:400;font-size:clamp(3
     <div class="footer-bottom">
       <span>© 2026 QuietDesk</span>
       <span>No uploads · No accounts · No tracking</span>
-      <span class="legal">ClearTake and Clockwick figures are estimates for guidance only, and Duenook does arithmetic and layout only — none of it is tax, legal, payroll or financial advice. StayAudit flags possible commission errors for review only and is not accounting or legal advice.</span>
+      <span class="legal">ClearTake and Clockwick figures are estimates for guidance only, and Duenook does arithmetic and layout only — none of it is tax, legal, payroll or financial advice. StayAudit flags possible commission errors for review only and is not accounting or legal advice. PlateMargin does menu arithmetic for guidance only and is not accounting, tax or pricing advice.</span>
     </div>
   </div>
 </footer>
